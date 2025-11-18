@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Dog Facts</string>
+    <string name="result_placeholder">Aquí aparecerá el hecho sobre perros</string>
+    <string name="no_results">No se encontraron resultados</string>
+    <string name="error_message">Error: %1$s</string>
+    <string name="loading">Cargando...</string>
+</resources>
